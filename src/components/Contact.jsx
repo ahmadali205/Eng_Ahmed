@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
-import { useLang, asset } from '../i18n.jsx';
-import { contact, qr, siteUrl } from '../content/profile.js';
+import { useLang } from '../i18n.jsx';
+import { contact } from '../content/profile.js';
 import SectionHeader from './SectionHeader.jsx';
 
 function CopyButton({ value, labels }) {
@@ -90,16 +90,6 @@ export default function Contact() {
                 </li>
               ))}
             </ul>
-            <div className="qr-mini">
-              <img src={asset(qr.svg)} alt={t.qr.alt} width="120" height="120" />
-              <div>
-                <strong>{t.qr.title}</strong>
-                <span dir="ltr">{siteUrl}</span>
-                <a href={asset(qr.png)} download="Ahmed-Ali-Portfolio-QR.png">
-                  <i className="bi bi-download" aria-hidden="true" /> {t.qr.png}
-                </a>
-              </div>
-            </div>
           </div>
 
           <div className="col-lg-7">
