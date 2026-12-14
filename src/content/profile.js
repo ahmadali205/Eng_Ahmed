@@ -84,7 +84,7 @@ export const content = {
       title: 'An engineer who has worked every side of a project',
       summary: [
         'I am a civil engineer with more than nine years on building and infrastructure projects in Saudi Arabia and Yemen. I started on site checking formwork, reinforcement and concrete pours, ran sites as a site manager, and managed earthworks for NEOM International Airport as a construction manager with more than 90 heavy equipment units and around 120 staff.',
-        "Today I am a Technical Office Engineer at LEVELs Co. in Jeddah, working on Al-Lu'lu Towers in North Obhur and Al-Morjan Residential Compound and covering shop drawings, quantities, subcontractor invoices, claims and variation orders, Primavera P6 schedules, Power BI reports, cash flow and cost control.",
+        "Today I am a Technical Office Engineer at LEVELs Co. in Jeddah, working on Al-Lu'lua Towers in South Obhur and Al-Morjan Residential Compound and covering shop drawings, quantities, subcontractor invoices, claims and variation orders, Primavera P6 schedules, Power BI reports, cash flow and cost control.",
         'Because I have built what I now plan and price, my schedules are realistic, my quantities are checked against the drawings and the site, and my reports give management a clear answer, not just numbers.',
       ],
       yearsLabel: 'Years of experience',
@@ -133,7 +133,7 @@ export const content = {
           context: 'Residential towers & compounds, Jeddah',
           current: true,
           projects: [
-            { name: "Al-Lu'lu Towers, North Obhur, Jeddah" },
+            { name: "Al-Lu'lua Towers, South Obhur, Jeddah" },
             { name: 'Al-Morjan Residential Compound, Jeddah' },
           ],
           points: [
@@ -280,8 +280,8 @@ export const content = {
       items: [
         {
           id: 'lulu',
-          name: "Al-Lu'lu Towers",
-          location: 'North Obhur, Jeddah',
+          name: "Al-Lu'lua Towers",
+          location: 'South Obhur, Jeddah',
           role: 'Technical office · planning & cost',
           text: 'Residential towers: shop drawings, quantities, subcontractor invoices, claims, the Primavera P6 baseline schedule and earned-value progress reports (samples in the gallery, figures hidden), cash flow and cost control.',
           icon: 'bi-buildings',
@@ -313,7 +313,7 @@ export const content = {
       items: [
         { img: 'site-night-raft', caption: 'Night shift on the plaza slab reinforcement' },
         { img: 'site-rebar-check', caption: 'Checking reinforcement and dowels before casting' },
-        { img: 'lulu-site-upper-floor', caption: "On the upper floors, Al-Lu'lu Towers" },
+        { img: 'lulu-site-upper-floor', caption: "On the upper floors, Al-Lu'lua Towers" },
         { img: 'site-slump-test', caption: 'Concrete slump test and sampling' },
         { img: 'site-night-pour', caption: 'Night concrete pour' },
         { img: 'site-frame', caption: 'Structural frame in progress' },
@@ -437,7 +437,7 @@ export const content = {
       title: 'مهندس عمل على كل جوانب المشروع',
       summary: [
         'مهندس مدني بخبرة تزيد على تسع سنوات في مشاريع المباني والبنية التحتية في السعودية واليمن. بدأت في الموقع بمراجعة الشدات والتسليح وصب الخرسانة، ثم أدرت المواقع كمدير موقع، وأدرت أعمال الحفر والردم في مطار نيوم الدولي كمدير إنشاءات مسؤول عن أكثر من 90 معدة ثقيلة ونحو 120 موظفًا.',
-        'أعمل اليوم مهندس مكتب فني في شركة LEVELs بجدة على مشروعي أبراج اللؤلؤة في أبحر الشمالية ومجمع المرجان السكني، وأتولى المخططات التنفيذية وحصر الكميات ومستخلصات مقاولي الباطن والمطالبات وأوامر التغيير وجداول Primavera P6 وتقارير Power BI والتدفق النقدي وضبط التكاليف.',
+        'أعمل اليوم مهندس مكتب فني في شركة LEVELs بجدة على مشروعي أبراج اللؤلؤة في أبحر الجنوبية ومجمع المرجان السكني، وأتولى المخططات التنفيذية وحصر الكميات ومستخلصات مقاولي الباطن والمطالبات وأوامر التغيير وجداول Primavera P6 وتقارير Power BI والتدفق النقدي وضبط التكاليف.',
         'ولأنني نفّذت بيدي ما أخطط له وأسعّره اليوم، تأتي جداولي واقعية، وكمياتي مطابقة للمخططات والموقع، وتقاريري تعطي الإدارة إجابة واضحة لا مجرد أرقام.',
       ],
       yearsLabel: 'سنوات الخبرة',
@@ -486,7 +486,7 @@ export const content = {
           context: 'أبراج ومجمعات سكنية، جدة',
           current: true,
           projects: [
-            { name: 'أبراج اللؤلؤة، أبحر الشمالية، جدة' },
+            { name: 'أبراج اللؤلؤة، أبحر الجنوبية، جدة' },
             { name: 'مجمع المرجان السكني، جدة' },
           ],
           points: [
@@ -634,7 +634,7 @@ export const content = {
         {
           id: 'lulu',
           name: 'أبراج اللؤلؤة',
-          location: 'أبحر الشمالية، جدة',
+          location: 'أبحر الجنوبية، جدة',
           role: 'المكتب الفني · التخطيط والتكاليف',
           text: 'أبراج سكنية: مخططات تنفيذية، وحصر كميات، ومستخلصات مقاولي الباطن، ومطالبات، والجدول الزمني الأساسي على Primavera P6 وتقارير الأداء بالقيمة المكتسبة (نماذج في المعرض مع إخفاء الأرقام)، وتدفق نقدي وضبط تكاليف.',
           icon: 'bi-buildings',
