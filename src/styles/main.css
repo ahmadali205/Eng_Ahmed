@@ -1807,3 +1807,22 @@ button.btn-outline-light-custom {
   color: var(--gold-deep);
   margin-inline-end: 8px;
 }
+/* three hero stats */
+.hero-stats {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+@media (max-width: 767.98px) {
+  .hero-stats {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .hero-stats > div:nth-child(n) {
+    border-top: 0;
+    padding: 16px 12px;
+  }
+  .hero-stats > div + div {
+    border-inline-start: 1px solid var(--line-navy);
+  }
+  .hero-stats dt {
+    font-size: 0.8rem;
+  }
+}

@@ -74,7 +74,6 @@ export const content = {
     },
     stats: [
       { value: '9+', label: 'Years in construction' },
-      { value: '$2M', label: 'Total cost of mall projects in Yemen' },
       { value: '90+', label: 'Heavy equipment units managed at NEOM' },
       { value: '120', label: 'Staff coordinated on site' },
     ],
@@ -290,15 +289,6 @@ export const content = {
           icon: 'bi-airplane',
           images: [],
         },
-        {
-          id: 'malls',
-          name: 'Malls in Taiz & Amran',
-          location: 'Yemen',
-          role: 'Civil Engineer',
-          text: 'Mixed-use malls with residential, commercial and social facilities, about USD 2 million in total cost.',
-          icon: 'bi-shop',
-          images: [],
-        },
       ],
     },
     controls: {
@@ -404,7 +394,6 @@ export const content = {
     },
     stats: [
       { value: '9+', label: 'سنوات في قطاع الإنشاءات' },
-      { value: '$2M', label: 'التكلفة الإجمالية لمشاريع المولات في اليمن' },
       { value: '90+', label: 'معدة ثقيلة أدرتها في نيوم' },
       { value: '120', label: 'موظفًا نسّقت عملهم في الموقع' },
     ],
@@ -618,15 +607,6 @@ export const content = {
           role: 'مدير إنشاءات · أعمال الحفر',
           text: 'الحفر والردم والتسوية وفق مناسيب التصميم، بأكثر من 90 معدة ثقيلة ونحو 120 موظفًا.',
           icon: 'bi-airplane',
-          images: [],
-        },
-        {
-          id: 'malls',
-          name: 'مولات تعز وعمران',
-          location: 'اليمن',
-          role: 'مهندس مدني',
-          text: 'مولات متعددة الاستخدام تضم مرافق سكنية وتجارية واجتماعية، بتكلفة إجمالية تقارب 2 مليون دولار.',
-          icon: 'bi-shop',
           images: [],
         },
       ],

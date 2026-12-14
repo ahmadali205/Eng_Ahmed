@@ -63,7 +63,7 @@ export default function Projects() {
           {p.items.map((project, i) => {
             const hasImages = project.images.length > 0;
             return (
-              <div className={i === 0 ? 'col-12' : 'col-md-6 col-lg-4'} key={project.id}>
+              <div className={i === 0 ? 'col-12' : p.items.length - 1 === 2 ? 'col-md-6' : 'col-md-6 col-lg-4'} key={project.id}>
                 <article className={`project-card${i === 0 ? ' is-featured' : ''}`}>
                   <div className="project-media">
                     {hasImages ? (
