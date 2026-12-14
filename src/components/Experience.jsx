@@ -1,19 +1,29 @@
 import { useState } from 'react';
 import { useLang } from '../i18n.jsx';
+import { careerRanges } from '../content/profile.js';
 import SectionHeader from './SectionHeader.jsx';
 
-// Start and end of each dated role, in years (month / 12), for the schedule bar.
-// Roles without dates (like the current one) are listed but not drawn.
-const RANGES = {
-  pm: [2022 + 10 / 12, 2024 + 5 / 12],
-  site: [2020 + 3 / 12, 2021 + 7 / 12],
-  civil: [2019 + 1 / 12, 2020 + 1 / 12],
-  structural: [2015 + 9 / 12, 2016 + 11 / 12],
-};
-const FROM = 2015;
-const TO = 2025;
+// Schedule bar: each role drawn from its start to its end (null = today).
+const now = new Date();
+const NOW = now.getFullYear() + now.getMonth() / 12;
+const FROM = 2016;
+const TO = Math.max(2026, now.getFullYear());
 const YEARS = Array.from({ length: TO - FROM + 1 }, (_, i) => FROM + i);
 const pct = (y) => ((y - FROM) / (TO + 1 - FROM)) * 100;
+
+function Progress({ value, status }) {
+  return (
+    <div className="progress-line">
+      <div className="progress-track" role="progressbar" aria-valuenow={value} aria-valuemin={0} aria-valuemax={100} aria-label={status}>
+        <span style={{ width: `${value}%` }} className={value >= 100 ? 'is-done' : ''} />
+      </div>
+      <span className="progress-value" dir="ltr">{value}%</span>
+      <span className={`status-chip${value >= 100 ? ' is-done' : ''}`}>{status}</span>
+    </div>
+  );
+}
+
+export { Progress };
 
 export default function Experience() {
   const { t } = useLang();
@@ -32,15 +42,17 @@ export default function Experience() {
             ))}
           </div>
           <div className="schedule-track">
+            <span className="schedule-today" style={{ insetInlineStart: `${pct(NOW)}%` }} aria-hidden="true" />
             {e.items
-              .filter((item) => RANGES[item.id])
+              .filter((item) => careerRanges[item.id])
               .map((item) => {
-                const [start, end] = RANGES[item.id];
+                const [start, endRaw] = careerRanges[item.id];
+                const end = endRaw ?? NOW;
                 return (
                   <button
                     key={item.id}
                     type="button"
-                    className={`schedule-bar${openId === item.id ? ' is-selected' : ''}`}
+                    className={`schedule-bar${openId === item.id ? ' is-selected' : ''}${item.current ? ' is-current' : ''}`}
                     style={{ insetInlineStart: `${pct(start)}%`, width: `${pct(end) - pct(start)}%` }}
                     onClick={() => setOpenId(item.id)}
                     title={`${item.role} · ${item.dates}`}
@@ -70,13 +82,24 @@ export default function Experience() {
                   <span className="timeline-dates">{item.dates}</span>
                   <span className="timeline-role">{item.role}</span>
                   <span className="timeline-meta">
-                    {item.company ? <span className="timeline-company">{item.company}</span> : <span className="placeholder-text">{e.companyPlaceholder}</span>}
+                    <span className="timeline-company">{item.company}</span>
                     <span aria-hidden="true"> · </span>
                     {item.context}
                   </span>
                   <i className="bi bi-chevron-down timeline-chevron" aria-hidden="true" />
                 </button>
                 <div id={`role-${item.id}`} className="timeline-body" hidden={!isOpen}>
+                  {item.projects && (
+                    <div className="role-projects">
+                      <h4>{e.projectsLabel}</h4>
+                      {item.projects.map((pr) => (
+                        <div className="role-project" key={pr.name}>
+                          <span className="role-project-name">{pr.name}</span>
+                          <Progress value={pr.progress} status={pr.status} />
+                        </div>
+                      ))}
+                    </div>
+                  )}
                   <ul>
                     {item.points.map((p) => (
                       <li key={p}>{p}</li>

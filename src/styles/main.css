@@ -1532,3 +1532,269 @@ button.btn-outline-light-custom {
 .tool-cta p { margin: 0 0 16px; }
 .nav-links .nav-tool { color: var(--gold); }
 .nav-links .nav-tool .bi { margin-inline-end: 4px; }
+
+/* ============================================================
+   Dec 2026 refresh: current-role pill, hero stats, credentials,
+   progress bars and project emblems.
+   ============================================================ */
+.about-photo {
+  height: auto;
+}
+
+.hero-now {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 18px;
+  padding: 7px 14px 7px 12px;
+  border: 1px solid rgba(200, 165, 90, 0.35);
+  border-radius: 999px;
+  background: rgba(200, 165, 90, 0.08);
+  color: var(--on-navy);
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+.now-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #4cc38a;
+  box-shadow: 0 0 0 0 rgba(76, 195, 138, 0.6);
+  animation: pulse 2.2s infinite;
+}
+.now-label {
+  color: var(--gold);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.75rem;
+}
+[dir='rtl'] .now-label {
+  letter-spacing: 0;
+  font-size: 0.85rem;
+}
+@keyframes pulse {
+  70% { box-shadow: 0 0 0 8px rgba(76, 195, 138, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(76, 195, 138, 0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .now-dot { animation: none; }
+}
+
+.hero-stats {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 0 0 56px;
+  border: 1px solid var(--line-navy);
+  border-radius: var(--radius);
+  background: rgba(6, 18, 42, 0.55);
+  backdrop-filter: blur(6px);
+}
+.hero-stats > div {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: flex-end;
+  gap: 4px;
+  padding: 22px 26px;
+}
+.hero-stats > div + div {
+  border-inline-start: 1px solid var(--line-navy);
+}
+.hero-stats dd {
+  margin: 0;
+  font-family: 'Archivo', sans-serif;
+  font-weight: 800;
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  line-height: 1;
+  color: var(--gold);
+  text-align: start;
+}
+.hero-stats dt {
+  font-weight: 500;
+  font-size: 0.92rem;
+  color: var(--on-navy-soft);
+  line-height: 1.4;
+}
+@media (max-width: 767.98px) {
+  .hero-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .hero-stats > div:nth-child(3) {
+    border-inline-start: 0;
+  }
+  .hero-stats > div:nth-child(n + 3) {
+    border-top: 1px solid var(--line-navy);
+  }
+  .hero-stats > div {
+    padding: 18px;
+  }
+}
+
+.credentials {
+  list-style: none;
+  margin: 26px 0 0;
+  padding: 22px 0 0;
+  border-top: 1px solid var(--line-navy);
+  display: grid;
+  gap: 14px;
+}
+.credentials li {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+.credentials i {
+  color: var(--gold);
+  font-size: 1.15rem;
+  margin-top: 2px;
+}
+.credentials small {
+  display: block;
+  color: var(--on-navy-soft);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+[dir='rtl'] .credentials small {
+  letter-spacing: 0;
+  font-size: 0.82rem;
+}
+
+/* progress (project % complete) */
+.progress-line {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 8px;
+}
+.progress-track {
+  flex: 1;
+  height: 8px;
+  border-radius: 999px;
+  background: var(--steel-100);
+  overflow: hidden;
+}
+.progress-track span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--gold-deep), var(--gold));
+}
+[dir='rtl'] .progress-track span {
+  background: linear-gradient(270deg, var(--gold-deep), var(--gold));
+}
+.progress-track span.is-done {
+  background: #3f9b6e;
+}
+.progress-value {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  font-weight: 500;
+  min-width: 3.2em;
+  text-align: end;
+}
+.status-chip {
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  background: var(--gold-soft);
+  color: var(--gold-deep);
+  white-space: nowrap;
+}
+.status-chip.is-done {
+  background: rgba(63, 155, 110, 0.12);
+  color: #2e7a55;
+}
+
+.role-projects {
+  margin: 12px 0 16px;
+  padding: 16px 18px;
+  border-radius: 8px;
+  background: var(--steel-50);
+}
+.role-projects h4 {
+  margin: 0 0 6px;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--gold-deep);
+  font-family: var(--font-mono);
+}
+[dir='rtl'] .role-projects h4 {
+  letter-spacing: 0;
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+}
+.role-project + .role-project {
+  margin-top: 12px;
+}
+.role-project-name {
+  font-weight: 600;
+  color: var(--ink);
+  font-size: 0.98rem;
+}
+
+.schedule-track {
+  overflow: visible;
+}
+.schedule-bar.is-current {
+  background: linear-gradient(90deg, var(--navy-700), var(--gold));
+}
+.schedule-bar.is-current.is-selected {
+  background: var(--gold);
+}
+.schedule-today {
+  position: absolute;
+  top: -6px;
+  bottom: -6px;
+  width: 2px;
+  background: var(--gold-deep);
+  opacity: 0.6;
+}
+
+/* project emblem when there is no photo */
+.project-emblem {
+  height: 100%;
+  display: grid;
+  place-items: center;
+  background-color: var(--navy-900);
+  background-image:
+    linear-gradient(rgba(200, 165, 90, 0.09) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(200, 165, 90, 0.09) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+.project-emblem i {
+  font-size: 3rem;
+  color: var(--gold);
+}
+.project-card:not(.is-featured) .project-media {
+  aspect-ratio: 16 / 7;
+}
+.project-body .progress-line {
+  margin-top: auto;
+  padding-top: 8px;
+}
+
+/* responsibilities: five cards */
+.resp-card ul {
+  margin-bottom: 0;
+}
+
+.footer-brand strong {
+  color: var(--white);
+}
+.hero-inner {
+  padding-bottom: 56px;
+}
+.hero-now {
+  display: flex;
+  width: fit-content;
+}
+.hero-now {
+  border-radius: 14px;
+}

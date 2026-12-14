@@ -100,7 +100,6 @@ The QR code opens **https://ahmadali205.github.io/Eng_Ahmed/** (the published si
 |---|---|
 | `public/qr/portfolio-qr.png` | High-resolution PNG (~2400 px) for print, CV, LinkedIn |
 | `public/qr/portfolio-qr.svg` | Vector, scales to any size |
-| `public/qr/portfolio-qr-card.pdf` / `.png` | Printable A6 card with name and titles |
 
 Black on white, 4-module quiet zone, error correction Q. If the site address ever changes:
 
@@ -109,7 +108,7 @@ pip install segno
 python3 scripts/make_qr.py https://new-address/
 ```
 
-and update `siteUrl` in `src/content/profile.js`. The printable card is built from `scripts/qr-card.html`.
+and update `siteUrl` in `src/content/profile.js`.
 
 ## 6. Project structure
 

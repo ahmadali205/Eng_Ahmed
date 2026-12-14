@@ -12,6 +12,10 @@ export default function Hero() {
           <p className="hero-kicker">
             <i className="bi bi-geo-alt" aria-hidden="true" /> {h.location}
           </p>
+          <p className="hero-now">
+            <span className="now-dot" aria-hidden="true" />
+            <span className="now-label">{h.nowLabel}</span> {h.now}
+          </p>
           <h1>{h.name}</h1>
           <ul className="hero-titles">
             {h.titles.map((title) => (
@@ -52,6 +56,16 @@ export default function Hero() {
             <span>{t.about.yearsLabel}</span>
           </div>
         </div>
+      </div>
+      <div className="container">
+        <dl className="hero-stats">
+          {t.stats.map((st) => (
+            <div key={st.label}>
+              <dt>{st.label}</dt>
+              <dd dir="ltr">{st.value}</dd>
+            </div>
+          ))}
+        </dl>
       </div>
     </header>
   );

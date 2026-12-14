@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { useLang, asset } from '../i18n.jsx';
 import SectionHeader from './SectionHeader.jsx';
+import { Progress } from './Experience.jsx';
 
 const thumb = (path) => path.replace(/\.jpg$/, '-sm.jpg');
 
@@ -78,9 +79,8 @@ export default function Projects() {
                         </span>
                       </button>
                     ) : (
-                      <div className="project-placeholder">
-                        <i className="bi bi-image" aria-hidden="true" />
-                        <span>{p.imagePlaceholder}</span>
+                      <div className="project-emblem" aria-hidden="true">
+                        <i className={`bi ${project.icon}`} />
                       </div>
                     )}
                   </div>
@@ -93,6 +93,7 @@ export default function Projects() {
                       <span>{p.roleLabel}:</span> {project.role}
                     </p>
                     <p className="project-text">{project.text}</p>
+                    {project.progress != null && <Progress value={project.progress} status={project.status} />}
                     {hasImages && project.images.length > 1 && (
                       <div className="project-thumbs">
                         {project.images.slice(1).map((img, j) => (

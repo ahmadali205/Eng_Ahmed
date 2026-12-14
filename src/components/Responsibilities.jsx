@@ -9,8 +9,8 @@ export default function Responsibilities() {
       <div className="container">
         <SectionHeader id="resp-title" eyebrow={r.eyebrow} title={r.title} />
         <div className="row g-4">
-          {r.groups.map((g) => (
-            <div className="col-md-6" key={g.title}>
+          {r.groups.map((g, i) => (
+            <div className={i < 3 ? 'col-md-6 col-lg-4' : 'col-md-6'} key={g.title}>
               <article className="resp-card">
                 <div className="resp-head">
                   <span className="icon-tile"><i className={`bi ${g.icon}`} aria-hidden="true" /></span>

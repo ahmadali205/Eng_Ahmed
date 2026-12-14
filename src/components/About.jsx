@@ -35,6 +35,17 @@ export default function About() {
                   </li>
                 ))}
               </ul>
+              <ul className="credentials">
+                {a.credentials.map((c) => (
+                  <li key={c.label}>
+                    <i className={`bi ${c.icon}`} aria-hidden="true" />
+                    <span>
+                      <small>{c.label}</small>
+                      {c.value}
+                    </span>
+                  </li>
+                ))}
+              </ul>
             </aside>
           </div>
         </div>

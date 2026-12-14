@@ -52,9 +52,6 @@ export default function QrSection() {
               <a className="btn-outline-light-custom" href={asset(qr.svg)} download="Ahmed-Ali-Portfolio-QR.svg">
                 <i className="bi bi-filetype-svg" aria-hidden="true" /> {q.svg}
               </a>
-              <a className="btn-outline-light-custom" href={asset(qr.card)} download="Ahmed-Ali-QR-Card.pdf">
-                <i className="bi bi-printer" aria-hidden="true" /> {q.card}
-              </a>
               <button type="button" className="btn-outline-light-custom" onClick={share}>
                 <i className="bi bi-share" aria-hidden="true" /> {q.share}
               </button>
