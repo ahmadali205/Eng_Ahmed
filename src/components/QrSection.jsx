@@ -24,7 +24,7 @@ export default function QrSection() {
   const share = async () => {
     if (navigator.share) {
       try {
-        await navigator.share({ title: t.hero.name, text: q.text, url: siteUrl });
+        await navigator.share({ title: t.hero.name, text: t.hero.statement, url: siteUrl });
         return;
       } catch (err) {
         if (err?.name === 'AbortError') return;
@@ -43,7 +43,6 @@ export default function QrSection() {
           <div className="qr-copy">
             <span className="eyebrow">{q.eyebrow}</span>
             <h2 id="qr-title">{q.title}</h2>
-            <p>{q.text}</p>
             <p className="qr-url" dir="ltr">{siteUrl}</p>
             <div className="qr-actions">
               <a className="btn-gold" href={asset(qr.png)} download="Ahmed-Ali-Portfolio-QR.png">

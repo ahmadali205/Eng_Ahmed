@@ -3,9 +3,9 @@ import { useLang, asset } from '../i18n.jsx';
 import SectionHeader from './SectionHeader.jsx';
 import { Progress } from './Experience.jsx';
 
-const thumb = (path) => path.replace(/\.jpg$/, '-sm.jpg');
+export const thumb = (path) => path.replace(/\.jpg$/, '-sm.jpg');
 
-function Lightbox({ images, index, onClose, onMove, labels, title }) {
+export function Lightbox({ images, index, onClose, onMove, labels, title }) {
   const closeRef = useRef(null);
   useEffect(() => {
     closeRef.current?.focus();

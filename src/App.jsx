@@ -6,6 +6,7 @@ import Responsibilities from './components/Responsibilities.jsx';
 import Expertise from './components/Expertise.jsx';
 import Skills from './components/Skills.jsx';
 import Projects from './components/Projects.jsx';
+import FieldGallery from './components/FieldGallery.jsx';
 import ProjectControls from './components/ProjectControls.jsx';
 import CvSection from './components/CvSection.jsx';
 import QrSection from './components/QrSection.jsx';
@@ -27,6 +28,7 @@ export default function App() {
         <Expertise />
         <Skills />
         <Projects />
+        <FieldGallery />
         <ProjectControls />
         <CvSection />
         <QrSection />

@@ -269,7 +269,7 @@ export const content = {
           role: 'Technical office · planning & cost',
           text: 'Residential towers: shop drawings, quantities, subcontractor invoices, claims, the Primavera P6 baseline schedule (pages in the gallery), cash flow and cost control.',
           icon: 'bi-buildings',
-          images: ['images/projects/towers-1.jpg', 'images/projects/towers-2.jpg', 'images/projects/towers-3.jpg', 'images/projects/towers-4.jpg', 'images/projects/towers-5.jpg', 'images/projects/lulu-schedule-1.jpg', 'images/projects/lulu-schedule-2.jpg', 'images/projects/lulu-schedule-3.jpg', 'images/projects/lulu-schedule-4.jpg'],
+          images: ['images/projects/towers-1.jpg', 'images/projects/towers-2.jpg', 'images/projects/towers-3.jpg', 'images/projects/towers-4.jpg', 'images/projects/towers-5.jpg', 'images/projects/lulu-structure-1.jpg', 'images/projects/lulu-structure-2.jpg', 'images/projects/lulu-structure-3.jpg', 'images/projects/lulu-schedule-1.jpg', 'images/projects/lulu-schedule-2.jpg', 'images/projects/lulu-schedule-3.jpg', 'images/projects/lulu-schedule-4.jpg'],
         },
         {
           id: 'morjan',
@@ -278,7 +278,7 @@ export const content = {
           role: 'Technical office · planning & cost',
           text: 'Residential compound for LEVELs Co.: shop drawings (a typical floor block-work layout is in the gallery), schedules, quantities, invoices and cost reporting.',
           icon: 'bi-houses',
-          images: ['images/projects/morjan-1.jpg', 'images/projects/morjan-shopdrawing-1.jpg', 'images/projects/morjan-shopdrawing-2.jpg'],
+          images: ['images/projects/morjan-1.jpg', 'images/projects/morjan-night-pour-1.jpg', 'images/projects/morjan-night-pour-2.jpg', 'images/projects/morjan-structure.jpg', 'images/projects/morjan-site-rebar.jpg', 'images/projects/morjan-shopdrawing-1.jpg', 'images/projects/morjan-shopdrawing-2.jpg'],
         },
         {
           id: 'neom',
@@ -289,6 +289,23 @@ export const content = {
           icon: 'bi-airplane',
           images: [],
         },
+      ],
+    },
+    field: {
+      eyebrow: 'On Site',
+      title: 'Where the numbers come from',
+      text: 'I check what I plan and price: reinforcement before casting, concrete tests, night pours and progress on the floors, then back to the office to report it.',
+      items: [
+        { img: 'site-night-raft', caption: 'Night shift on the raft reinforcement' },
+        { img: 'site-rebar-check', caption: 'Checking reinforcement and dowels before casting' },
+        { img: 'lulu-site-upper-floor', caption: "On the upper floors, Al-Lu'lu Towers" },
+        { img: 'site-slump-test', caption: 'Concrete slump test and sampling' },
+        { img: 'morjan-night-pour-1', caption: 'Night concrete pour, Al-Morjan' },
+        { img: 'site-frame', caption: 'Structural frame in progress' },
+        { img: 'site-night-works', caption: 'Raft works under lights' },
+        { img: 'office-dashboards', caption: 'Technical office: progress dashboards' },
+        { img: 'office-desk', caption: 'Technical office' },
+        { img: 'team', caption: 'With the project team' },
       ],
     },
     controls: {
@@ -347,7 +364,6 @@ export const content = {
     qr: {
       eyebrow: 'Portfolio QR Code',
       title: 'Scan to open this site',
-      text: 'Add it to your CV, email signature or LinkedIn so anyone can open my profile in one scan.',
       alt: 'QR code that opens Ahmed Ali’s portfolio website',
       png: 'Download QR (PNG)',
       svg: 'Download SVG',
@@ -589,7 +605,7 @@ export const content = {
           role: 'المكتب الفني · التخطيط والتكاليف',
           text: 'أبراج سكنية: مخططات تنفيذية، وحصر كميات، ومستخلصات مقاولي الباطن، ومطالبات، والجدول الزمني الأساسي على Primavera P6 (صفحات منه في المعرض)، وتدفق نقدي وضبط تكاليف.',
           icon: 'bi-buildings',
-          images: ['images/projects/towers-1.jpg', 'images/projects/towers-2.jpg', 'images/projects/towers-3.jpg', 'images/projects/towers-4.jpg', 'images/projects/towers-5.jpg', 'images/projects/lulu-schedule-1.jpg', 'images/projects/lulu-schedule-2.jpg', 'images/projects/lulu-schedule-3.jpg', 'images/projects/lulu-schedule-4.jpg'],
+          images: ['images/projects/towers-1.jpg', 'images/projects/towers-2.jpg', 'images/projects/towers-3.jpg', 'images/projects/towers-4.jpg', 'images/projects/towers-5.jpg', 'images/projects/lulu-structure-1.jpg', 'images/projects/lulu-structure-2.jpg', 'images/projects/lulu-structure-3.jpg', 'images/projects/lulu-schedule-1.jpg', 'images/projects/lulu-schedule-2.jpg', 'images/projects/lulu-schedule-3.jpg', 'images/projects/lulu-schedule-4.jpg'],
         },
         {
           id: 'morjan',
@@ -598,7 +614,7 @@ export const content = {
           role: 'المكتب الفني · التخطيط والتكاليف',
           text: 'مجمع سكني لشركة LEVELs: مخططات تنفيذية (مخطط توزيع البلوك لدور متكرر في المعرض) وجداول زمنية وحصر كميات ومستخلصات وتقارير تكاليف.',
           icon: 'bi-houses',
-          images: ['images/projects/morjan-1.jpg', 'images/projects/morjan-shopdrawing-1.jpg', 'images/projects/morjan-shopdrawing-2.jpg'],
+          images: ['images/projects/morjan-1.jpg', 'images/projects/morjan-night-pour-1.jpg', 'images/projects/morjan-night-pour-2.jpg', 'images/projects/morjan-structure.jpg', 'images/projects/morjan-site-rebar.jpg', 'images/projects/morjan-shopdrawing-1.jpg', 'images/projects/morjan-shopdrawing-2.jpg'],
         },
         {
           id: 'neom',
@@ -609,6 +625,23 @@ export const content = {
           icon: 'bi-airplane',
           images: [],
         },
+      ],
+    },
+    field: {
+      eyebrow: 'من الموقع',
+      title: 'من هنا تأتي الأرقام',
+      text: 'أتابع بنفسي ما أخطط له وأسعّره: التسليح قبل الصب، واختبارات الخرسانة، والصب الليلي، وتقدم الأدوار، ثم أعود إلى المكتب لأحوّل ذلك إلى تقارير.',
+      items: [
+        { img: 'site-night-raft', caption: 'وردية ليلية على تسليح اللبشة' },
+        { img: 'site-rebar-check', caption: 'مراجعة التسليح والأشاير قبل الصب' },
+        { img: 'lulu-site-upper-floor', caption: 'في الأدوار العليا، أبراج اللؤلؤ' },
+        { img: 'site-slump-test', caption: 'اختبار هبوط الخرسانة وأخذ العينات' },
+        { img: 'morjan-night-pour-1', caption: 'صب خرسانة ليلي، المرجان' },
+        { img: 'site-frame', caption: 'الهيكل الإنشائي أثناء التنفيذ' },
+        { img: 'site-night-works', caption: 'أعمال اللبشة تحت الإضاءة الليلية' },
+        { img: 'office-dashboards', caption: 'المكتب الفني: لوحات متابعة التقدم' },
+        { img: 'office-desk', caption: 'المكتب الفني' },
+        { img: 'team', caption: 'مع فريق المشروع' },
       ],
     },
     controls: {
@@ -667,7 +700,6 @@ export const content = {
     qr: {
       eyebrow: 'رمز QR للموقع',
       title: 'امسح الرمز لفتح الموقع',
-      text: 'أضفه إلى سيرتك الذاتية أو توقيع بريدك أو لينكدإن، ليفتح أي شخص ملفي المهني بمسحة واحدة.',
       alt: 'رمز QR يفتح الموقع الشخصي لأحمد علي',
       png: 'تحميل الرمز (PNG)',
       svg: 'تحميل SVG',
