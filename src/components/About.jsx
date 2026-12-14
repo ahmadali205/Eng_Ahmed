@@ -39,6 +39,11 @@ export default function About() {
               <i className={`bi ${c.icon}`} aria-hidden="true" />
               <h3>{c.label}</h3>
               <p>{c.value}</p>
+              {c.link && (
+                <a className="pillar-link" href={c.link} target="_blank" rel="noopener noreferrer">
+                  {c.linkText} <i className="bi bi-box-arrow-up-right" aria-hidden="true" />
+                </a>
+              )}
             </div>
           ))}
         </div>

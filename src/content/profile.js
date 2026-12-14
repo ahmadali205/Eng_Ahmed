@@ -100,6 +100,7 @@ export const content = {
       ],
       credentials: [
         { icon: 'bi-mortarboard', label: 'Education', value: "B.Sc. Civil Engineering, Sana'a University (2010 – 2015)" },
+        { icon: 'bi-patch-check', label: 'Professional accreditation', value: 'Saudi Council of Engineers, Engineer (Civil), member since 2023', link: 'certs/SCE-Certificate.pdf', linkText: 'View certificate' },
         { icon: 'bi-award', label: 'Certification', value: 'PMP, in preparation' },
         { icon: 'bi-translate', label: 'Languages', value: 'Arabic (native), English' },
       ],
@@ -453,6 +454,7 @@ export const content = {
       ],
       credentials: [
         { icon: 'bi-mortarboard', label: 'التعليم', value: 'بكالوريوس الهندسة المدنية، جامعة صنعاء (2010 – 2015)' },
+        { icon: 'bi-patch-check', label: 'الاعتماد المهني', value: 'الهيئة السعودية للمهندسين، مهندس (مدني)، عضو منذ 2023', link: 'certs/SCE-Certificate.pdf', linkText: 'عرض الشهادة' },
         { icon: 'bi-award', label: 'الشهادات', value: 'PMP، قيد التحضير' },
         { icon: 'bi-translate', label: 'اللغات', value: 'العربية (اللغة الأم)، الإنجليزية' },
       ],
