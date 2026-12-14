@@ -1,6 +1,6 @@
-import { useState } from 'react';
-import { useLang } from '../i18n.jsx';
-import { contact } from '../content/profile.js';
+import { useEffect, useState } from 'react';
+import { useLang, asset } from '../i18n.jsx';
+import { contact, qr, siteUrl } from '../content/profile.js';
 import SectionHeader from './SectionHeader.jsx';
 
 function CopyButton({ value, labels }) {
@@ -24,7 +24,12 @@ function CopyButton({ value, labels }) {
 export default function Contact() {
   const { t } = useLang();
   const c = t.contact;
-  const [form, setForm] = useState({ name: '', email: '', company: '', message: '' });
+  const [form, setForm] = useState({ name: '', email: '', company: '', service: '', message: '' });
+  useEffect(() => {
+    const onPick = (e) => setForm((f) => ({ ...f, service: e.detail }));
+    window.addEventListener('pick-service', onPick);
+    return () => window.removeEventListener('pick-service', onPick);
+  }, []);
   const [status, setStatus] = useState('');
 
   const update = (key) => (e) => setForm((f) => ({ ...f, [key]: e.target.value }));
@@ -35,7 +40,7 @@ export default function Contact() {
       setStatus('error');
       return;
     }
-    const subject = `Portfolio enquiry from ${form.name}${form.company ? ` (${form.company})` : ''}`;
+    const subject = `${form.service || 'Portfolio enquiry'} - ${form.name}${form.company ? ` (${form.company})` : ''}`;
     const body = `${form.message}\n\n${form.name}\n${form.email}${form.company ? `\n${form.company}` : ''}`;
     window.location.href = `mailto:${contact.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     setStatus('opened');
@@ -62,7 +67,7 @@ export default function Contact() {
   ];
 
   return (
-    <section id="contact" className="section" aria-labelledby="contact-title">
+    <section id="contact" className="section section-tint" aria-labelledby="contact-title">
       <div className="container">
         <div className="row g-5">
           <div className="col-lg-5">
@@ -85,6 +90,16 @@ export default function Contact() {
                 </li>
               ))}
             </ul>
+            <div className="qr-mini">
+              <img src={asset(qr.svg)} alt={t.qr.alt} width="120" height="120" />
+              <div>
+                <strong>{t.qr.title}</strong>
+                <span dir="ltr">{siteUrl}</span>
+                <a href={asset(qr.png)} download="Ahmed-Ali-Portfolio-QR.png">
+                  <i className="bi bi-download" aria-hidden="true" /> {t.qr.png}
+                </a>
+              </div>
+            </div>
           </div>
 
           <div className="col-lg-7">
@@ -99,9 +114,18 @@ export default function Contact() {
                   <label htmlFor="cf-email" className="form-label">{c.form.email}</label>
                   <input id="cf-email" type="email" className="form-control" value={form.email} onChange={update('email')} autoComplete="email" required dir="ltr" />
                 </div>
-                <div className="col-12">
+                <div className="col-md-6">
                   <label htmlFor="cf-company" className="form-label">{c.form.company}</label>
                   <input id="cf-company" className="form-control" value={form.company} onChange={update('company')} autoComplete="organization" />
+                </div>
+                <div className="col-md-6">
+                  <label htmlFor="cf-service" className="form-label">{c.form.service}</label>
+                  <select id="cf-service" className="form-select" value={form.service} onChange={update('service')}>
+                    <option value="">{c.form.serviceAny}</option>
+                    {t.services.items.map((it) => (
+                      <option key={it.title} value={it.title}>{it.title}</option>
+                    ))}
+                  </select>
                 </div>
                 <div className="col-12">
                   <label htmlFor="cf-message" className="form-label">{c.form.message}</label>

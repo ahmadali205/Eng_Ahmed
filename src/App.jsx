@@ -1,15 +1,11 @@
 import NavBar from './components/NavBar.jsx';
 import Hero from './components/Hero.jsx';
 import About from './components/About.jsx';
-import Experience from './components/Experience.jsx';
-import Responsibilities from './components/Responsibilities.jsx';
-import Expertise from './components/Expertise.jsx';
-import Skills from './components/Skills.jsx';
+import Services from './components/Services.jsx';
 import Projects from './components/Projects.jsx';
 import FieldGallery from './components/FieldGallery.jsx';
-import ProjectControls from './components/ProjectControls.jsx';
-import CvSection from './components/CvSection.jsx';
-import QrSection from './components/QrSection.jsx';
+import Skills from './components/Skills.jsx';
+import Experience from './components/Experience.jsx';
 import Contact from './components/Contact.jsx';
 import Footer from './components/Footer.jsx';
 
@@ -23,15 +19,11 @@ export default function App() {
       <main id="main">
         <Hero />
         <About />
-        <Experience />
-        <Responsibilities />
-        <Expertise />
-        <Skills />
+        <Services />
         <Projects />
         <FieldGallery />
-        <ProjectControls />
-        <CvSection />
-        <QrSection />
+        <Skills />
+        <Experience />
         <Contact />
       </main>
       <Footer />

@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { useLang, asset } from '../i18n.jsx';
 
-const SECTIONS = ['about', 'experience', 'expertise', 'skills', 'projects', 'controls', 'contact'];
+const SECTIONS = ['home', 'about', 'services', 'projects', 'skills', 'experience', 'contact'];
 
 export default function NavBar() {
   const { t, toggle, lang } = useLang();
@@ -30,7 +30,7 @@ export default function NavBar() {
   return (
     <nav className={`site-nav${scrolled ? ' is-scrolled' : ''}`} aria-label="Main">
       <div className="container nav-inner">
-        <a className="brand" href="#top" onClick={() => setOpen(false)}>
+        <a className="brand" href="#home" onClick={() => setOpen(false)}>
           <span className="brand-mark" aria-hidden="true">AA</span>
           <span className="brand-name">{t.hero.name}</span>
         </a>
