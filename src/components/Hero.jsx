@@ -1,7 +1,7 @@
 import { useLang, asset } from '../i18n.jsx';
 import { cv } from '../content/profile.js';
 
-const HERO_BG = 'images/projects/lulu-structure-2.jpg';
+const HERO_BG = 'images/projects/site-night-pour.jpg';
 const STAT_ICONS = ['bi-hourglass-split', 'bi-truck', 'bi-people'];
 
 export default function Hero() {

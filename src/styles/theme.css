@@ -30,9 +30,10 @@
   --nav-h: 76px;
 }
 [dir='rtl'] {
-  --font-display: 'IBM Plex Sans Arabic', Tahoma, Arial, sans-serif;
-  --font-body: 'IBM Plex Sans Arabic', Tahoma, Arial, sans-serif;
+  --font-display: 'Almarai', 'IBM Plex Sans Arabic', Tahoma, Arial, sans-serif;
+  --font-body: 'Almarai', 'IBM Plex Sans Arabic', Tahoma, Arial, sans-serif;
 }
+.lang-switch:lang(ar) { font-family: 'Almarai', sans-serif; }
 body { font-size: 1.0625rem; }
 .section-tint { background: var(--grey); }
 .section-navy { background: var(--black); }
