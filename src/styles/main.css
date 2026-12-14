@@ -1798,3 +1798,12 @@ button.btn-outline-light-custom {
 .hero-now {
   border-radius: 14px;
 }
+.role-project + .role-project {
+  margin-top: 4px;
+}
+.role-project-name::before {
+  content: '\F3E8';
+  font-family: 'bootstrap-icons';
+  color: var(--gold-deep);
+  margin-inline-end: 8px;
+}

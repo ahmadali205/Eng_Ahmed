@@ -1,7 +1,7 @@
 // =============================================================
 //  SITE CONTENT — edit this file to update the website.
 //  Every text has an English (en) and Arabic (ar) version.
-//  Source of truth: the latest CV (Dec 2026).
+//  Source of truth: the latest CV (CV - Ahmed A Nahmani - 2027.pdf).
 // =============================================================
 
 // Contact details and files (same in both languages)
@@ -62,7 +62,7 @@ export const content = {
     hero: {
       name: 'Ahmed Ali',
       nowLabel: 'Now',
-      now: 'Technical Office Engineer (Planning & Cost) · LEVELs Co. (Marahel)',
+      now: 'Technical Office Engineer · LEVELs Co., Jeddah',
       titles: ['Technical Office', 'Planning & Scheduling', 'Cost Control', 'Quantity Surveying', 'Claims & VOs'],
       statement: 'I turn drawings, quantities and schedules into decisions that keep construction projects on time, on budget and contractually protected.',
       intro:
@@ -74,7 +74,7 @@ export const content = {
     },
     stats: [
       { value: '9+', label: 'Years in construction' },
-      { value: '100%', label: "Al-Lu'lu Towers completed" },
+      { value: '$2M', label: 'Total cost of mall projects in Yemen' },
       { value: '90+', label: 'Heavy equipment units managed at NEOM' },
       { value: '120', label: 'Staff coordinated on site' },
     ],
@@ -83,7 +83,7 @@ export const content = {
       title: 'An engineer who has worked every side of a project',
       summary: [
         'I am a civil engineer with more than nine years on building and infrastructure projects in Saudi Arabia and Yemen. I started on site checking formwork, reinforcement and concrete pours, ran sites as a site manager, and managed earthworks for NEOM International Airport as a construction manager with more than 90 heavy equipment units and around 120 staff.',
-        "Today I work in the technical office of LEVELs Co. (Marahel) in Jeddah as a Technical Office Engineer for planning and cost. I took Al-Lu'lu Towers in North Obhur through to completion and now support Al-Morjan Residential Compound, covering shop drawings, quantities, subcontractor invoices, claims and variation orders, Primavera P6 schedules, Power BI reports, cash flow and cost control.",
+        "Today I am a Technical Office Engineer at LEVELs Co. in Jeddah, working on Al-Lu'lu Towers in North Obhur and Al-Morjan Residential Compound and covering shop drawings, quantities, subcontractor invoices, claims and variation orders, Primavera P6 schedules, Power BI reports, cash flow and cost control.",
         'Because I have built what I now plan and price, my schedules are realistic, my quantities are checked against the drawings and the site, and my reports give management a clear answer, not just numbers.',
       ],
       yearsLabel: 'Years of experience',
@@ -92,7 +92,7 @@ export const content = {
       strengths: [
         'Planning & scheduling (Primavera P6)',
         'Cost control, cash flow & KPIs',
-        'Shop drawings & shop drawing log',
+        'Shop drawings & document control',
         'Quantity surveying, BOQ & invoices',
         'Time & cost claims, variation orders',
         'Site execution & team leadership',
@@ -112,21 +112,20 @@ export const content = {
       items: [
         {
           id: 'current',
-          role: 'Technical Office Engineer (Planning & Cost)',
-          company: 'LEVELs Co. (Marahel)',
+          role: 'Technical Office Engineer',
+          company: 'LEVELs Co.',
           dates: 'Dec 2024 – Present',
           context: 'Residential towers & compounds, Jeddah',
           current: true,
           projects: [
-            { name: "Al-Lu'lu Towers, North Obhur, Jeddah", progress: 100, status: 'Completed' },
-            { name: 'Al-Morjan Residential Compound', progress: 30, status: 'In progress' },
+            { name: "Al-Lu'lu Towers, North Obhur, Jeddah" },
+            { name: 'Al-Morjan Residential Compound, Jeddah' },
           ],
           points: [
             'Prepared concrete-dimension and masonry shop drawings for the towers and contributed to the structural drawing set.',
-            'Set up and maintained the shop drawing log for all disciplines and handed it over to Document Control.',
-            'Quantity take-off for architectural, structural and part of the mechanical works; prepared subcontractor progress invoices and contributed to the BOQ.',
+            'Quantity take-off for contractual and executed architectural and structural works; prepared subcontractor progress invoices and contributed to the BOQ.',
             'Prepared time and cost claims and variation orders with delay analysis and full supporting documents.',
-            'Built and updated Primavera P6 schedules, issued weekly and monthly reports and Power BI dashboards.',
+            'Built and updated Primavera P6 schedules tracked against the baseline; issued weekly and monthly reports and Power BI dashboards.',
             'Prepared the project cash flow, contributed to the procurement plan, and tracked cost control reports and KPIs.',
           ],
         },
@@ -174,17 +173,16 @@ export const content = {
       groups: [
         {
           icon: 'bi-rulers',
-          title: 'Shop drawings & document control',
+          title: 'Shop drawings',
           items: [
             'Concrete-dimension and masonry shop drawings for the towers, plus input to the structural drawing set.',
-            'A shop drawing log for all disciplines, tracking submittal and approval status, handed over to Document Control.',
           ],
         },
         {
           icon: 'bi-calculator',
           title: 'Quantities, BOQ & payments',
           items: [
-            'Quantity take-off for contractual and executed architectural and structural works, and part of the mechanical works.',
+            'Quantity take-off for contractual and executed architectural and structural works.',
             'Subcontractor progress invoices based on verified executed works and quantities.',
             'Preparing and reviewing the project Bill of Quantities.',
           ],
@@ -200,7 +198,7 @@ export const content = {
           icon: 'bi-calendar3-range',
           title: 'Planning, reporting & procurement',
           items: [
-            'Primavera P6 schedules: linking activities and tracking progress against targets.',
+            'Primavera P6 schedules: linking activities and tracking progress against the baseline.',
             'Weekly and monthly reports and Power BI dashboards on progress and percent complete.',
             'Procurement plan that aligns material needs and delivery dates with the schedule.',
           ],
@@ -221,7 +219,7 @@ export const content = {
       items: [
         { icon: 'bi-diagram-3', title: 'Planning & Scheduling', text: 'Primavera P6 schedules with linked activities and progress tracked against targets.' },
         { icon: 'bi-graph-down-arrow', title: 'Cost Control', text: 'Cash flow, cost reports and KPIs that show variances early enough to act.' },
-        { icon: 'bi-folder2-open', title: 'Technical Office', text: 'Shop drawings and a shop drawing log that keep design, consultant and site aligned.' },
+        { icon: 'bi-folder2-open', title: 'Technical Office', text: 'Shop drawings and document control that keep design, consultant and site aligned.' },
         { icon: 'bi-clipboard-data', title: 'Quantity Surveying', text: 'Take-offs, BOQ and subcontractor invoices built on verified quantities.' },
         { icon: 'bi-shield-check', title: 'Claims & Variations', text: 'Time and cost claims with delay analysis and the documents to support them.' },
         { icon: 'bi-cone-striped', title: 'Construction Management', text: 'Site execution, heavy equipment and large teams, from building works to airport earthworks.' },
@@ -240,7 +238,7 @@ export const content = {
             { icon: 'bi-file-earmark-spreadsheet', name: 'Microsoft Excel (advanced)', desc: 'Quantities, invoices, cash flow & cost reports', areas: ['cost', 'report', 'plan'] },
             { icon: 'bi-bar-chart-line', name: 'Power BI', desc: 'Data analysis & progress dashboards', areas: ['report', 'cost'] },
             { icon: 'bi-vector-pen', name: 'AutoCAD Architecture', desc: 'Architectural & masonry shop drawings', areas: ['design'] },
-            { icon: 'bi-bricks', name: 'AutoCAD Structure Detailing', desc: 'Concrete-dimension & structural details', areas: ['design'] },
+            { icon: 'bi-bricks', name: 'AutoCAD', desc: 'Concrete-dimension & structural details', areas: ['design'] },
           ],
         },
         {
@@ -270,9 +268,7 @@ export const content = {
           name: "Al-Lu'lu Towers",
           location: 'North Obhur, Jeddah',
           role: 'Technical office · planning & cost',
-          text: 'Residential towers: shop drawings, shop drawing log, quantities, subcontractor invoices, claims, P6 schedules, cash flow and cost control through to completion.',
-          progress: 100,
-          status: 'Completed',
+          text: 'Residential towers: shop drawings, quantities, subcontractor invoices, claims, P6 schedules, cash flow and cost control.',
           icon: 'bi-buildings',
           images: ['images/projects/towers-1.jpg', 'images/projects/towers-2.jpg', 'images/projects/towers-3.jpg', 'images/projects/towers-4.jpg', 'images/projects/towers-5.jpg'],
         },
@@ -281,9 +277,7 @@ export const content = {
           name: 'Al-Morjan Residential Compound',
           location: 'Jeddah, Saudi Arabia',
           role: 'Technical office · planning & cost',
-          text: 'Ongoing residential compound for LEVELs Co. (Marahel): schedules, quantities, invoices and cost reporting.',
-          progress: 30,
-          status: 'In progress',
+          text: 'Residential compound for LEVELs Co.: schedules, quantities, invoices and cost reporting.',
           icon: 'bi-houses',
           images: [],
         },
@@ -398,7 +392,7 @@ export const content = {
     hero: {
       name: 'أحمد علي',
       nowLabel: 'حاليًا',
-      now: 'مهندس مكتب فني (تخطيط وتكاليف) · شركة LEVELs (مراحل)',
+      now: 'مهندس مكتب فني · شركة LEVELs، جدة',
       titles: ['المكتب الفني', 'التخطيط والجدولة', 'ضبط التكاليف', 'حصر الكميات', 'المطالبات وأوامر التغيير'],
       statement: 'أحوّل المخططات والكميات والجداول الزمنية إلى قرارات تُبقي المشروع ضمن الوقت والميزانية وتحفظ حقوقه التعاقدية.',
       intro:
@@ -410,7 +404,7 @@ export const content = {
     },
     stats: [
       { value: '9+', label: 'سنوات في قطاع الإنشاءات' },
-      { value: '100%', label: 'نسبة إنجاز أبراج اللؤلؤ' },
+      { value: '$2M', label: 'التكلفة الإجمالية لمشاريع المولات في اليمن' },
       { value: '90+', label: 'معدة ثقيلة أدرتها في نيوم' },
       { value: '120', label: 'موظفًا نسّقت عملهم في الموقع' },
     ],
@@ -419,7 +413,7 @@ export const content = {
       title: 'مهندس عمل على كل جوانب المشروع',
       summary: [
         'مهندس مدني بخبرة تزيد على تسع سنوات في مشاريع المباني والبنية التحتية في السعودية واليمن. بدأت في الموقع بمراجعة الشدات والتسليح وصب الخرسانة، ثم أدرت المواقع كمدير موقع، وأدرت أعمال الحفر والردم في مطار نيوم الدولي كمدير إنشاءات مسؤول عن أكثر من 90 معدة ثقيلة ونحو 120 موظفًا.',
-        'أعمل اليوم في المكتب الفني لشركة LEVELs (مراحل) في جدة مهندسَ مكتب فني للتخطيط والتكاليف. رافقت مشروع أبراج اللؤلؤ في أبحر الشمالية حتى اكتماله، وأعمل حاليًا على مجمع المرجان السكني، وأتولى المخططات التنفيذية وحصر الكميات ومستخلصات مقاولي الباطن والمطالبات وأوامر التغيير وجداول Primavera P6 وتقارير Power BI والتدفق النقدي وضبط التكاليف.',
+        'أعمل اليوم مهندس مكتب فني في شركة LEVELs بجدة على مشروعي أبراج اللؤلؤ في أبحر الشمالية ومجمع المرجان السكني، وأتولى المخططات التنفيذية وحصر الكميات ومستخلصات مقاولي الباطن والمطالبات وأوامر التغيير وجداول Primavera P6 وتقارير Power BI والتدفق النقدي وضبط التكاليف.',
         'ولأنني نفّذت بيدي ما أخطط له وأسعّره اليوم، تأتي جداولي واقعية، وكمياتي مطابقة للمخططات والموقع، وتقاريري تعطي الإدارة إجابة واضحة لا مجرد أرقام.',
       ],
       yearsLabel: 'سنوات الخبرة',
@@ -428,7 +422,7 @@ export const content = {
       strengths: [
         'التخطيط والجدولة (Primavera P6)',
         'ضبط التكاليف والتدفق النقدي ومؤشرات الأداء',
-        'المخططات التنفيذية وسجلها',
+        'المخططات التنفيذية وإدارة الوثائق',
         'حصر الكميات وجداولها والمستخلصات',
         'مطالبات الوقت والتكلفة وأوامر التغيير',
         'التنفيذ في الموقع وقيادة الفرق',
@@ -448,21 +442,20 @@ export const content = {
       items: [
         {
           id: 'current',
-          role: 'مهندس مكتب فني (تخطيط وتكاليف)',
-          company: 'شركة LEVELs (مراحل)',
+          role: 'مهندس مكتب فني',
+          company: 'شركة LEVELs',
           dates: 'ديسمبر 2024 – حتى الآن',
           context: 'أبراج ومجمعات سكنية، جدة',
           current: true,
           projects: [
-            { name: 'أبراج اللؤلؤ، أبحر الشمالية، جدة', progress: 100, status: 'مكتمل' },
-            { name: 'مجمع المرجان السكني', progress: 30, status: 'قيد التنفيذ' },
+            { name: 'أبراج اللؤلؤ، أبحر الشمالية، جدة' },
+            { name: 'مجمع المرجان السكني، جدة' },
           ],
           points: [
             'إعداد مخططات أبعاد الخرسانة والبلوك التنفيذية للأبراج، والمساهمة في المخططات الإنشائية.',
-            'إنشاء سجل المخططات التنفيذية لجميع التخصصات وإدارته، ثم تسليمه لإدارة الوثائق.',
-            'حصر كميات الأعمال المعمارية والإنشائية وجزء من الأعمال الميكانيكية، وإعداد مستخلصات مقاولي الباطن، والمساهمة في جداول الكميات.',
+            'حصر الكميات التعاقدية والمنفذة للأعمال المعمارية والإنشائية، وإعداد مستخلصات مقاولي الباطن، والمساهمة في جداول الكميات.',
             'إعداد مطالبات الوقت والتكلفة وأوامر التغيير مع تحليل التأخير والمستندات الداعمة كاملة.',
-            'إعداد جداول Primavera P6 وتحديثها، وإصدار التقارير الأسبوعية والشهرية ولوحات Power BI.',
+            'إعداد جداول Primavera P6 وتحديثها ومتابعتها مقابل الخطة الأساسية، وإصدار التقارير الأسبوعية والشهرية ولوحات Power BI.',
             'إعداد التدفق النقدي للمشروع، والمساهمة في خطة المشتريات، ومتابعة تقارير ضبط التكاليف ومؤشرات الأداء.',
           ],
         },
@@ -510,17 +503,16 @@ export const content = {
       groups: [
         {
           icon: 'bi-rulers',
-          title: 'المخططات التنفيذية وإدارة الوثائق',
+          title: 'المخططات التنفيذية',
           items: [
             'مخططات أبعاد الخرسانة والبلوك التنفيذية للأبراج، والمساهمة في المخططات الإنشائية.',
-            'سجل مخططات تنفيذية لجميع التخصصات يتابع حالة التقديم والاعتماد، وتم تسليمه لإدارة الوثائق.',
           ],
         },
         {
           icon: 'bi-calculator',
           title: 'الكميات والمستخلصات',
           items: [
-            'حصر الكميات التعاقدية والمنفذة للأعمال المعمارية والإنشائية وجزء من الأعمال الميكانيكية.',
+            'حصر الكميات التعاقدية والمنفذة للأعمال المعمارية والإنشائية.',
             'مستخلصات مقاولي الباطن بناءً على الأعمال والكميات المنفذة بعد التحقق منها.',
             'إعداد جداول كميات المشروع ومراجعتها.',
           ],
@@ -536,7 +528,7 @@ export const content = {
           icon: 'bi-calendar3-range',
           title: 'التخطيط والتقارير والمشتريات',
           items: [
-            'جداول Primavera P6 بربط الأنشطة ومتابعة التقدم مقابل المستهدف.',
+            'جداول Primavera P6 بربط الأنشطة ومتابعة التقدم مقابل الخطة الأساسية.',
             'تقارير أسبوعية وشهرية ولوحات Power BI عن التقدم ونسب الإنجاز.',
             'خطة مشتريات تربط احتياجات المواد ومواعيد التوريد بالجدول الزمني.',
           ],
@@ -557,7 +549,7 @@ export const content = {
       items: [
         { icon: 'bi-diagram-3', title: 'التخطيط والجدولة', text: 'جداول Primavera P6 بأنشطة مترابطة وتقدم يُقاس مقابل المستهدف.' },
         { icon: 'bi-graph-down-arrow', title: 'ضبط التكاليف', text: 'تدفق نقدي وتقارير تكاليف ومؤشرات أداء تكشف الانحراف مبكرًا.' },
-        { icon: 'bi-folder2-open', title: 'المكتب الفني', text: 'مخططات تنفيذية وسجل لها يُبقي التصميم والاستشاري والموقع على خط واحد.' },
+        { icon: 'bi-folder2-open', title: 'المكتب الفني', text: 'مخططات تنفيذية وإدارة وثائق تُبقي التصميم والاستشاري والموقع على خط واحد.' },
         { icon: 'bi-clipboard-data', title: 'حصر الكميات', text: 'حصر وجداول كميات ومستخلصات مبنية على كميات متحقق منها.' },
         { icon: 'bi-shield-check', title: 'المطالبات والتغييرات', text: 'مطالبات وقت وتكلفة مع تحليل التأخير والمستندات التي تثبتها.' },
         { icon: 'bi-cone-striped', title: 'إدارة الإنشاءات', text: 'تنفيذ في الموقع ومعدات ثقيلة وفرق كبيرة، من المباني إلى أعمال حفر المطارات.' },
@@ -576,7 +568,7 @@ export const content = {
             { icon: 'bi-file-earmark-spreadsheet', name: 'Microsoft Excel (متقدم)', desc: 'الكميات والمستخلصات والتدفق النقدي وتقارير التكاليف', areas: ['cost', 'report', 'plan'] },
             { icon: 'bi-bar-chart-line', name: 'Power BI', desc: 'تحليل البيانات ولوحات متابعة التقدم', areas: ['report', 'cost'] },
             { icon: 'bi-vector-pen', name: 'AutoCAD Architecture', desc: 'المخططات التنفيذية المعمارية والبلوك', areas: ['design'] },
-            { icon: 'bi-bricks', name: 'AutoCAD Structure Detailing', desc: 'أبعاد الخرسانة والتفاصيل الإنشائية', areas: ['design'] },
+            { icon: 'bi-bricks', name: 'AutoCAD', desc: 'أبعاد الخرسانة والتفاصيل الإنشائية', areas: ['design'] },
           ],
         },
         {
@@ -606,9 +598,7 @@ export const content = {
           name: 'أبراج اللؤلؤ',
           location: 'أبحر الشمالية، جدة',
           role: 'المكتب الفني · التخطيط والتكاليف',
-          text: 'أبراج سكنية: مخططات تنفيذية وسجلها، وحصر كميات، ومستخلصات مقاولي الباطن، ومطالبات، وجداول P6، وتدفق نقدي وضبط تكاليف حتى اكتمال المشروع.',
-          progress: 100,
-          status: 'مكتمل',
+          text: 'أبراج سكنية: مخططات تنفيذية، وحصر كميات، ومستخلصات مقاولي الباطن، ومطالبات، وجداول P6، وتدفق نقدي وضبط تكاليف.',
           icon: 'bi-buildings',
           images: ['images/projects/towers-1.jpg', 'images/projects/towers-2.jpg', 'images/projects/towers-3.jpg', 'images/projects/towers-4.jpg', 'images/projects/towers-5.jpg'],
         },
@@ -617,9 +607,7 @@ export const content = {
           name: 'مجمع المرجان السكني',
           location: 'جدة، المملكة العربية السعودية',
           role: 'المكتب الفني · التخطيط والتكاليف',
-          text: 'مجمع سكني قيد التنفيذ لشركة LEVELs (مراحل): جداول زمنية وحصر كميات ومستخلصات وتقارير تكاليف.',
-          progress: 30,
-          status: 'قيد التنفيذ',
+          text: 'مجمع سكني لشركة LEVELs: جداول زمنية وحصر كميات ومستخلصات وتقارير تكاليف.',
           icon: 'bi-houses',
           images: [],
         },

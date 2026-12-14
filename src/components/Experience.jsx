@@ -95,7 +95,7 @@ export default function Experience() {
                       {item.projects.map((pr) => (
                         <div className="role-project" key={pr.name}>
                           <span className="role-project-name">{pr.name}</span>
-                          <Progress value={pr.progress} status={pr.status} />
+                          {pr.progress != null && <Progress value={pr.progress} status={pr.status} />}
                         </div>
                       ))}
                     </div>
