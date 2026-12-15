@@ -68,7 +68,7 @@ export const content = {
       titles: ['Technical Office', 'Planning & Scheduling', 'Cost Control', 'Quantity Surveying', 'Claims & VOs'],
       statement: 'I turn drawings, quantities and schedules into decisions that keep construction projects on time, on budget and contractually protected.',
       intro:
-        'Civil engineer with 9+ years on building and infrastructure projects in Saudi Arabia and Yemen, from site execution and construction management to the technical office of a residential towers developer in Jeddah.',
+        'Civil engineer with 9+ years on building and infrastructure projects in Saudi Arabia, from site execution and construction management to the technical office of a residential towers developer in Jeddah.',
       downloadCv: 'Download CV',
       contactMe: 'Contact Me',
       photoPlaceholder: 'Profile photo',
@@ -83,7 +83,7 @@ export const content = {
       eyebrow: 'About Me',
       title: 'An engineer who has worked every side of a project',
       summary: [
-        'I am a civil engineer with more than nine years on building and infrastructure projects in Saudi Arabia and Yemen. I started on site checking formwork, reinforcement and concrete pours, ran sites as a site manager, and managed earthworks for NEOM International Airport as a construction manager with more than 90 heavy equipment units and around 120 staff.',
+        'I am a civil engineer with more than nine years on building and infrastructure projects in Saudi Arabia. I started on site checking formwork, reinforcement and concrete pours, ran sites as a site manager, and managed earthworks for NEOM International Airport as a construction manager with more than 90 heavy equipment units and around 120 staff.',
         "Today I am a Technical Office Engineer at LEVELs Co. in Jeddah, working on Al-Lu'lua Towers in South Obhur and Al-Morjan Residential Compound and covering shop drawings, quantities, subcontractor invoices, claims and variation orders, Primavera P6 schedules, Power BI reports, cash flow and cost control.",
         'Because I have built what I now plan and price, my schedules are realistic, my quantities are checked against the drawings and the site, and my reports give management a clear answer, not just numbers.',
       ],
@@ -422,7 +422,7 @@ export const content = {
       titles: ['المكتب الفني', 'التخطيط والجدولة', 'ضبط التكاليف', 'حصر الكميات', 'المطالبات وأوامر التغيير'],
       statement: 'أحوّل المخططات والكميات والجداول الزمنية إلى قرارات تُبقي المشروع ضمن الوقت والميزانية وتحفظ حقوقه التعاقدية.',
       intro:
-        'مهندس مدني بخبرة تزيد على 9 سنوات في مشاريع المباني والبنية التحتية في السعودية واليمن، من التنفيذ في الموقع وإدارة الإنشاءات إلى المكتب الفني لدى مطوّر أبراج سكنية في جدة.',
+        'مهندس مدني بخبرة تزيد على 9 سنوات في مشاريع المباني والبنية التحتية في المملكة العربية السعودية، من التنفيذ في الموقع وإدارة الإنشاءات إلى المكتب الفني لدى مطوّر أبراج سكنية في جدة.',
       downloadCv: 'تحميل السيرة الذاتية',
       contactMe: 'تواصل معي',
       photoPlaceholder: 'الصورة الشخصية',
@@ -437,7 +437,7 @@ export const content = {
       eyebrow: 'نبذة عني',
       title: 'مهندس عمل على كل جوانب المشروع',
       summary: [
-        'مهندس مدني بخبرة تزيد على تسع سنوات في مشاريع المباني والبنية التحتية في السعودية واليمن. بدأت في الموقع بمراجعة الشدات والتسليح وصب الخرسانة، ثم أدرت المواقع كمدير موقع، وأدرت أعمال الحفر والردم في مطار نيوم الدولي كمدير إنشاءات مسؤول عن أكثر من 90 معدة ثقيلة ونحو 120 موظفًا.',
+        'مهندس مدني بخبرة تزيد على تسع سنوات في مشاريع المباني والبنية التحتية في المملكة العربية السعودية. بدأت في الموقع بمراجعة الشدات والتسليح وصب الخرسانة، ثم أدرت المواقع كمدير موقع، وأدرت أعمال الحفر والردم في مطار نيوم الدولي كمدير إنشاءات مسؤول عن أكثر من 90 معدة ثقيلة ونحو 120 موظفًا.',
         'أعمل اليوم مهندس مكتب فني في شركة LEVELs بجدة على مشروعي أبراج اللؤلؤة في أبحر الجنوبية ومجمع المرجان السكني، وأتولى المخططات التنفيذية وحصر الكميات ومستخلصات مقاولي الباطن والمطالبات وأوامر التغيير وجداول Primavera P6 وتقارير Power BI والتدفق النقدي وضبط التكاليف.',
         'ولأنني نفّذت بيدي ما أخطط له وأسعّره اليوم، تأتي جداولي واقعية، وكمياتي مطابقة للمخططات والموقع، وتقاريري تعطي الإدارة إجابة واضحة لا مجرد أرقام.',
       ],
